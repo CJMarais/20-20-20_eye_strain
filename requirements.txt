@@ -1,0 +1,5 @@
+# Runtime
+# standard library only
+
+# Chart generation
+reportlab
